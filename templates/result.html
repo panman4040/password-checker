@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Result
+{% endblock %}
+
+{% block main %}
+    <div class="display-result">
+        <p style="color: #6c757d; font-size: 0.8rem;">powered by <a href="https://github.com/dropbox/zxcvbn" target="_blank" rel="noopener noreferrer" class="link-secondary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">zxcvbn</a> and <a href="https://haveibeenpwned.com/Passwords" target="_blank" rel="noopener noreferrer" class="link-secondary link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover">pwned passwords</a></p>
+        <p style="font-size:clamp(1rem, 5vw, 4rem); font-weight: 600">your statistics</p>
+        <p style="color: #6c757d; font-size: 1rem;">calculated in <span id="calc-time"></span> ms</p>
+        <br>
+        <div class="display-result-statistics">
+            <p>strength: <span id="strength"></span></p>
+            <p>estimated time to guess: <span id="guess-time"></span></p>
+            <p style="color: #6c757d; font-size: 0.8rem;">assuming offline slow-hash scenario, 10k guesses/second</p>
+            <p>guesses: <span id="guesses"></span></p>
+            <p>warning: <span id="warning"></span></p>
+            <div id="suggestion"></div>
+            <br>
+            <p style="color: #6c757d; font-size: 0.8rem;">all evaluation (zxcvbn) runs client-side, and breach checks use Have I Been Pwned k-anonymity API. the actual password never leaves the browser</p>
+        </div>
+    </div>
+
+    <a href="/" class="btn btn-secondary">back to index</a>
+{% endblock %}
+

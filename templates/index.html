@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Index
+{% endblock %}
+
+{% block main %}
+    <div class="display-index">
+        <h1>how strong is your password?</h1>
+
+        <form id="form">
+            <div class="submit-container">
+                <div class="password-container">
+                    <input id="password" autocomplete="new-password" required type="password" class="form-control mx-auto" name="password" placeholder="enter password here">
+                    <i class="fa-solid fa-eye" id="show-password" onclick="togglePassword()"></i>
+                </div>
+                <button type="submit" class="btn btn-secondary">submit</button>
+            </div>
+        </form>
+    </div>
+{% endblock %}
+
